@@ -10,7 +10,8 @@ package gemara
 #EvaluationLog: {
 	#Log
 	metadata: type: "EvaluationLog"
-	// result is the aggregate outcome across all evaluations in this log
+	// result is the aggregate outcome across all evaluations in this log.
+	// The schema does not check it against the results in evaluations, so readers should not rely on it alone.
 	result: #Result
 	evaluations: [#ControlEvaluation, ...#ControlEvaluation] @go(Evaluations,type=[]*ControlEvaluation)
 

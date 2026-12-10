@@ -951,7 +951,9 @@ components:
         result:
           allOf:
           - $ref: "#/components/schemas/Result"
-          description: result is the aggregate outcome across all evaluations in this log
+          description: |-
+            result is the aggregate outcome across all evaluations in this log.
+            The schema does not check it against the results in evaluations, so readers should not rely on it alone.
       type: object
       x-rules:
       - "Within one evidence list an id appears once: listing an item twice in the same place says nothing. Every rule here skips an item with no id, which the schema already reports where the id is missing."
